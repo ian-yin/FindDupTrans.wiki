@@ -58,9 +58,14 @@ Then multiple attempts would be different images. If you know you are only going
 > Do not try and tie an HTTP Method to one CRUD
 action only.
 
-#### Verb or Noun in URLs?
+#### Verb or Noun in Request URLs?
 
-Example 1
+Verb - a word used to describe an action, state, or occurrence.
+Noun - a word that functions as the name of some specific thing or set of things.
+
+***In the following examples 1 and 2, the request URLs are using verbs.***
+
+Example 1 (bad)
 
 ```
 POST /SendUserMessage HTTP/1.1
@@ -70,7 +75,7 @@ Content-Type: application/x-www-form-urlencoded
 username=philsturgeon&message=Hello!
 ```
 
-Example 2
+Example 2 (bad)
 
 ```
 POST /users/philsturgeon/send-message HTTP/1.1
@@ -80,7 +85,7 @@ Content-Type: application/json
 { "message" : "Hello!" }
 ```
 
-***Nope***, because that is still using a verb in the URL. A verb is an action - a doing term - and our API only needs one verb - the HTTP Method. All other verbs need to stay out of the URL.
+***But the API only needs one verb - the HTTP Method (POST, GET, PATCH, DELETE, etc). All other verbs need to stay out of the URL.***
 
 Example 3 (more RESTful)
 
