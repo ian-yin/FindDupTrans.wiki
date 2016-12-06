@@ -58,7 +58,7 @@ Then multiple attempts would be different images. If you know you are only going
 > Do not try and tie an HTTP Method to one CRUD
 action only.
 
-#### Verb or Noun?
+#### Verb or Noun in URLs?
 
 Example 1
 
