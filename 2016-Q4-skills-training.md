@@ -149,7 +149,7 @@ Whichever framework with knowledge of REST you use, you would find that the data
 
 [Standard JSON API response format](http://stackoverflow.com/questions/12806386/standard-json-api-response-format)
 
-#### 1. [JSON-API](http://jsonapi.org/)
+#### 1. JSON-API
 
 There is one recommended format on [JSON-API](http://jsonapi.org/format/), which maybe you all just want to use. It suggests that both single resources and resource collections should both be inside a plural key.
 
