@@ -60,8 +60,8 @@ action only.
 
 #### Verb or Noun in Request URLs?
 
-Verb - a word used to describe an action, state, or occurrence.
-Noun - a word that functions as the name of some specific thing or set of things.
+  - Verb - a word used to describe an action, state, or occurrence.
+  - Noun - a word that functions as the name of some specific thing or set of things.
 
 ***In the following examples 1 and 2, the request URLs are using verbs.***
 
