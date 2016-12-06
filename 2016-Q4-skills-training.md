@@ -149,29 +149,7 @@ Whichever framework with knowledge of REST you use, you would find that the data
 
 [Standard JSON API response format](http://stackoverflow.com/questions/12806386/standard-json-api-response-format)
 
-#### 1. JSON-API
-
-There is one recommended format on [JSON-API](http://jsonapi.org/format/), which maybe you all just want to use. It suggests that both single resources and resource collections should both be inside a plural key.
-
-```
-{
-  "posts": [{
-    "id": "1",
-    "title": "Rails is Omakase"
-  }]
-}
-```
-
-Pros
-
-  - Consistent response. It always has the same structure 
-
-Cons
-
-  - Some RESTful/Data utilities freak about having single responses in an array
-  - Potentially confusing to humans
-
-#### 2. Twitter-style
+#### 1. Twitter-style
 
 Ask for one user get one user:
 
@@ -208,7 +186,7 @@ Cons
 
 This is potentially a reasonable solution if you will never use pagination or metadata.
 
-#### 3. Facebook-style
+#### 2. Facebook-style
 
 Ask for one user get one user:
 
@@ -245,7 +223,7 @@ Cons
 
   - Single items still can only have metadata by embedding it in the item resource
 
-#### 4. Much Namespace, Nice Output
+#### 3. Much Namespace, Nice Output
 
 Namespace the single items.
 
