@@ -145,9 +145,7 @@ Accept: application/json
 
 ### Response Content Structure
 
-Whichever framework with knowledge of REST you use, you would find that the data is not in their specific preferred format.
-
-[Standard JSON API response format](http://stackoverflow.com/questions/12806386/standard-json-api-response-format)
+There is no consistent format for the response content structure. [JSON API](http://jsonapi.org/format/) provides a great resource for building APIs in JSON.
 
 #### 1. Twitter-style
 
