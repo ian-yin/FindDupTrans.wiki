@@ -104,6 +104,8 @@ We are creating a new message that belongs to a user. Other HTTP actions can be 
 
 ### 3. Endpoints
 
+Below is the example of how to turn an action into endpoint.
+
 | Action         | Endpoint               |
 |----------------|------------------------|
 | Create         | POST /users            |
