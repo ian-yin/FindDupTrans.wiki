@@ -31,11 +31,11 @@ Users
   - GET /users/X/followers - Find all the followers for a specific user.
   - GET /users/X/followers/Y - Find a specific follower for a specific user.
 
-> In these examples X and Y can be an auto-incrementing ID as many developers will assume. One important factor with auto-incrementing ID’s is that anyone with access to your API will know exactly how many resources you have, which might not be a statistic you want your competitors to have.
+> In these examples X and Y can be an auto-incrementing ID as many developers will assume. One important factor to take into consideration with auto-incrementing ID’s is that anyone with access to your API will know exactly how many resources you have, which might not be a statistic you want them to have.
 > 
-> Consumers could also write a script which hits /users/1, then /users/2 and /users/3, etc., scraping all data as it goes. Sure they could probably do that from the “list” endpoints anyway, but not all resources should have a “get all” approach.
+> For example, consumers could write a script which hits /users/1, then /users/2 and /users/3, etc., scraping all data as it goes.
 > 
-> Instead, a universal unique identifier (UUID) is often a good idea.
+> Instead, looking at using a universal unique identifier (UUID) is often a good idea.
 
 #### Delete resources
 
