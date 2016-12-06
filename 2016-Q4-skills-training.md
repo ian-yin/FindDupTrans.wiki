@@ -123,7 +123,7 @@ Below is the example of mapping an action into endpoint.
 ### Request
 
 ```
-GET /places/X HTTP/1.1
+GET /users/philsturgeon HTTP/1.1
 Host: localhost:8000
 Accept: application/json
 ```
@@ -134,10 +134,11 @@ Accept: application/json
 {
   "data": [
     "id": 1,
-    "name": "Mireille Rodriguez",
-    "address1": "12106 Omari Wells Apt. 801",
-    "address2": "",
-    "city": "East Romanberg"
+    "username": "philsturgeon",
+    "firstName": "Phil",
+    "lastName": "Sturgeon",
+    "email": "philsturgeon@example.com",
+    ...
   ]
 }
 ```
