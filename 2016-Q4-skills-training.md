@@ -123,64 +123,22 @@ Below is the example of how to turn an action into endpoint.
 ### Request
 
 ```
-POST /inventory/books/_search HTTP/1.1
-Host: e112a9580d79dc683f39a4215f209b53.ap-southeast-2.aws.found.io:9243
-Content-Type: application/json
-Authorization: Basic ZWxhc3RpYzp4eXE4Wlg1TzJKT0RLYVFVcklBakVNS24=
-Cache-Control: no-cache
-Postman-Token: 48a280c0-d1cb-b817-e3c2-a82733513600
-
-{
-	"query": {
-		"match": { "name": "API" }
-	}
-}
+GET /places/X HTTP/1.1
+Host: localhost:8000
+Accept: application/json
 ```
 
 ### Response
 
 ```
-Access-Control-Allow-Credentials: true
-Access-Control-Allow-Headers: Origin, Accept, Content-Type, Authorization, X-Requested-With
-Access-Control-Allow-Methods: DELETE, GET, HEAD, OPTIONS, POST, PUT
-Access-Control-Allow-Origin: chrome-extension://fhbjgbiflinjbdggehcddcbncdddomop
-Access-Control-Max-Age: 1728000
-Connection: keep-alive
-Content-Encoding: gzip
-Content-Length: 293
-Content-Type: application/json; charset=UTF-8
-Date: Thu, 01 Dec 2016 11:17:09 GMT
-Server: fp/0d3c07
-X-Found-Handling-Cluster: e112a9580d79dc683f39a4215f209b53
-X-Found-Handling-Instance: instance-0000000001
-X-Found-Handling-Server: 10.0.27.187
-
 {
-  "took": 17,
-  "timed_out": false,
-  "_shards": {
-    "total": 5,
-    "successful": 5,
-    "failed": 0
-  },
-  "hits": {
-    "total": 1,
-    "max_score": 0.25811607,
-    "hits": [
-      {
-        "_index": "inventory",
-        "_type": "books",
-        "_id": "AViWQtf6Nse952RHnFOe",
-        "_score": 0.25811607,
-        "_source": {
-          "name": "Build APIs that you never hate Edition 2",
-          "isbn": "0123456789",
-          "price": 23.2,
-          "description": "How to plan and create REST APIs"
-        }
-      }
-    ]
-  }
+  "data": [
+    "id": 1,
+    "name": "Mireille Rodriguez",
+    "address1": "12106 Omari Wells Apt. 801",
+    "address2": "",
+    "city": "East Romanberg"
+  ]
 }
 ```
 
