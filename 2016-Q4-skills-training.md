@@ -99,9 +99,8 @@ Content-Type: application/json
 
 We are creating a new message that belongs to a user. Other HTTP actions can be made to the identical URL:
   
-  - GET /users/philsturgeon/messages
-  - PATCH /users/philsturgeon/messages/xdWRwerG
-  -  DELETE /users/philsturgeon/messages/xdWRwerG
+  - GET /users/philsturgeon/messages - Get all messages for philsturgeon
+  - DELETE /users/philsturgeon/messages - Delete all messages for philsturgeon
 
 ### 3. Endpoints
 
