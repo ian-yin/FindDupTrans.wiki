@@ -364,17 +364,44 @@ Scenario: Wrong Arguments for user follow
 
 ### 1. Subresources
 
-If an API has places as a resource and wants to allow access to a places check-ins, an endpoint could be made to handle exactly that:
+If an API has users as a resource and wants to allow access to comments, an endpoint could be made to handle exactly that: for example
 
 ```
-/users/X/comments
+/users/philsturgeon/comments
 ```
 
-The downside here is that if you have already requested GET /users/X, then fetching the comments will require an extra HTTP request. That also assumes the only related data is comments. When the API also has other subresources like images look up, using “subresources” would only mean that two extra HTTP requests per place need to happen.
+Response would be similar as below.
 
-Some may try to avoid going over HTTP too many times by shoving as much data as possible into one request, so when you call the /places endpoint you automatically get checkins, current_campaign and images. Unfortunately, shoving all of the information into the response (whether or not the client has indicated any interest in it) means waiting for huge file downloads full of irrelevant data.
+```
+{
+  "data": [
+    "id": 1,
+    "username": "philsturgeon",
+    "firstName": "Phil",
+    "lastName": "Sturgeon",
+    "email": "philsturgeon@example.com",
+    "comments": {
+      "data": [
+        {
+          "id": 123423
+          "text": "Sorry I said those inappropriate things!"
+        }
+      ]
+    }
+  ]
+}
+```
 
-The trade-off here is between downloading enough data to avoid making the user wait for subsequent loads and downloading too much data to make them wait for the initial load is hard. An API needs the flexibility, and making subresources the only way to load related data is restrictive for the API consumer.
+You can reduce the amount of HTTP requests by using subresources. Instead of requesting /users/philsturgeon and doing another request for /comments/philsturgeon, you can use /users/philsturgeon/comments which will return you the data you need.
+
+Some may try to avoid going over HTTP too many times by shoving as much data as possible into one request, so when you call the /users endpoint you automatically get comments, and maybe other subresources. Unfortunately, shoving all of the information into the response (whether or not the client has indicated any interest in it) means waiting for huge file downloads full of irrelevant data.
+
+The trade-off here is between:
+ 
+- making multiple requests to get the required data
+- making one request which has all the data (which they may not need) and having to wait for the load. 
+
+An API needs the flexibility and making subresources the only way to load related data is restrictive for the API consumer.
 
 ### 2. Foreign Key Arrays
 
