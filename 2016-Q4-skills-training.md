@@ -408,14 +408,18 @@ An API needs the flexibility and making subresources the only way to load relate
 Another approach to related data is to provide an array of foreign keys in the output.
 
 ```
+```
 {
-  "post": {
-    "id": 1
-    "title": "Progressive Enhancement is Dead",
-    "_links": {
-      "comments": ["1", "2"]
+  "data": [
+    "id": 1,
+    "username": "philsturgeon",
+    "firstName": "Phil",
+    "lastName": "Sturgeon",
+    "email": "philsturgeon@example.com",
+    "comments": {
+      "data": [1, 2]
     }
-  }
+  ]
 }
 ```
 
