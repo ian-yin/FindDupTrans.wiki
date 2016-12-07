@@ -145,7 +145,9 @@ Accept: application/json
 
 ### Response Content Structure
 
-There is no consistent format for the response content structure. [JSON API](http://jsonapi.org/format/) provides a great resource for building APIs in JSON.
+There is no consistent format for the response content structure, but [JSON API](http://jsonapi.org/format/) is a great starting resource on how to structure response content in JSON.
+
+Below are some examples from other API providers.
 
 #### 1. Twitter-style
 
@@ -195,7 +197,7 @@ Ask for one user get one user:
 }
 ```
 
-Ask for a collection of things, and get a collection of things, but names- paced:
+Ask for a collection of things, and get a collection of things, but namespaced:
 
 ```
 {
