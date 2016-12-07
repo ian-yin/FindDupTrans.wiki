@@ -370,28 +370,6 @@ If an API has users as a resource and wants to allow access to comments, an endp
 /users/philsturgeon/comments
 ```
 
-Response would be similar as below.
-
-```
-{
-  "data": [
-    "id": 1,
-    "username": "philsturgeon",
-    "firstName": "Phil",
-    "lastName": "Sturgeon",
-    "email": "philsturgeon@example.com",
-    "comments": {
-      "data": [
-        {
-          "id": 123423
-          "text": "Sorry I said those inappropriate things!"
-        }
-      ]
-    }
-  ]
-}
-```
-
 You can reduce the amount of HTTP requests by using subresources. Instead of requesting /users/philsturgeon and doing another request for /comments/philsturgeon, you can use /users/philsturgeon/comments which will return you the data you need.
 
 Some may try to avoid going over HTTP too many times by shoving as much data as possible into one request, so when you call the /users endpoint you automatically get comments, and maybe other subresources. Unfortunately, shoving all of the information into the response (whether or not the client has indicated any interest in it) means waiting for huge file downloads full of irrelevant data.
@@ -466,31 +444,18 @@ This would include the checkins for that place, and the images inside the place 
 ```
 {
   "data": [
-    {
-      "id": 2,
-	   "name": "Videology",
-      "lat": 40.713857,
-      "lon": -73.961936,
-      "created_at": "2013-04-02",
-      "checkins" : [
-        // ...
-      ],
-      "merchant" : {
-        // ...
-      }
-    },
-    {
-      "id": 1,
-      "name": "Barcade",
-      "lat": 40.712017,
-      "lon": -73.950995,
-      "created_at": "2012-09-23",
-      "checkins" : [
-        // ...
-      ],
-      "merchant" : {
-        // ...
-      }
+    "id": 1,
+    "username": "philsturgeon",
+    "firstName": "Phil",
+    "lastName": "Sturgeon",
+    "email": "philsturgeon@example.com",
+    "comments": {
+      "data": [
+        {
+          "id": 123423
+          "text": "Sorry I said those inappropriate things!"
+        }
+      ]
     }
   ]
 }
