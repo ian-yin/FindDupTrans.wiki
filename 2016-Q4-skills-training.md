@@ -408,7 +408,6 @@ An API needs the flexibility and making subresources the only way to load relate
 Another approach to related data is to provide an array of foreign keys in the output.
 
 ```
-```
 {
   "data": [
     "id": 1,
