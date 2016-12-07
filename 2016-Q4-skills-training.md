@@ -430,18 +430,16 @@ Instead of just putting the foreign keys into the resource, you can take things 
 
 ```
 {
-  "posts": [{
-    "id": "1"
-    "title": "Awesome API Book",
+  "data": [
+    "id": 1,
+    "username": "philsturgeon",
+    "firstName": "Phil",
+    "lastName": "Sturgeon",
+    "email": "philsturgeon@example.com",
     "_links": {
       "comments": ["1", "2"] 
-    },{
-    "id": "2"
-    "title": "But Really That API Book",
-    "_links": {
-      "comments": ["3"]
     }
-  }],
+  ],
   "_linked": {
     "comments": [
       {
@@ -453,12 +451,7 @@ Instead of just putting the foreign keys into the resource, you can take things 
         "id": "2"
         "message": "I lolled",
         "created_at": "2014-08-24T20:04:01Z"
-      }, 
-      {
-        "id": "3"
-        "message": "Ugh JSON-API...",
-        "created_at": "2014-08-29T14:01:13Z"
-      } 
+      }
     ]
   } 
 }
