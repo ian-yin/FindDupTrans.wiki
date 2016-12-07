@@ -315,11 +315,7 @@ When constructing your API error responses, you pretty much just need to make an
 
 With an API, there are a few things to test, but the most basic idea is, "when I request this URL, I want to see a foo resource", and "when I throw this JSON at the API, it should a) accept it or b) freak out."
 
-This can be done in several ways, and a lot of people will instantly try to unit test it, but that quickly becomes a nightmare. While you might think just writing a bit of code with your favourite HTTP client is simple, if you have over 50 endpoints and want to do multiple checks per endpoint, you end up with a mess of code which can become hard to maintain, especially if your favourite HTTP client releases a major version with a brand new interface. The more code you have in your tests, the higher the chances of your tests being rubbish.
-
-One very simplistic approach will be to use a BDD (Behaviour Driven Development) tool e.g:Behat and Cubumber.
-
-Time for [an example](https://github.com/philsturgeon/build-apis-you-wont-hate/blob/master/chapter5/app/tests/behat/features/places.feature)
+A simple approach to test your APIs is to use a BDD (Behaviour Driven Development) tool like Behat.
 
 ```
 Feature: Places
