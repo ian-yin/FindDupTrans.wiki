@@ -437,9 +437,7 @@ Instead of just putting the foreign keys into the resource, you can take things 
 
 ### 4. Embedded Documents (aka Nesting)
 
-An API consumer could call the endpoint with the following query string parameter: ```/places?include=checkins,images```
-
-This would include the checkins for that place, and the images inside the place resource:
+An API consumer could call the endpoint with the following query string parameter: ```/users/philsturgeon?include=comments,images```
 
 ```
 {
@@ -456,16 +454,17 @@ This would include the checkins for that place, and the images inside the place 
           "text": "Sorry I said those inappropriate things!"
         }
       ]
+    },
+    "images": {
+      "data": [
+        {
+          ...
+        }
+      ]
     }
   ]
 }
 ```
-
-It can reduce HTTP requests or reduce download size depending on what the consumer wants.
-
-### 5. Summary
-
-The most important thing here is that an API has some way to include related data. Regardless of whether sideloading or embedding is the approach used, it is important to pick one.
 
 ## Debugging
 
