@@ -694,6 +694,7 @@ GET /article/1234 HTTP/1.1
 
 ## References
 
+  - https://github.com/philsturgeon/build-apis-you-wont-hate
   - https://www.drupal.org/project/restful
   - http://jsonapi.org/format/
   - http://restcookbook.com/
