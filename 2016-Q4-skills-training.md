@@ -367,10 +367,10 @@ Scenario: Wrong Arguments for user follow
 If an API has places as a resource and wants to allow access to a places check-ins, an endpoint could be made to handle exactly that:
 
 ```
-/places/X/checkins
+/users/X/comments
 ```
 
-The downside here is that if you have already requested GET /places/X, then fetching the check-ins will require an extra HTTP request. That also assumes the only related data is check-ins. When the API also has images, and current_campaign to look up, using “subresources” would only mean that two extra HTTP requests per place need to happen.
+The downside here is that if you have already requested GET /users/X, then fetching the comments will require an extra HTTP request. That also assumes the only related data is comments. When the API also has other subresources like images look up, using “subresources” would only mean that two extra HTTP requests per place need to happen.
 
 Some may try to avoid going over HTTP too many times by shoving as much data as possible into one request, so when you call the /places endpoint you automatically get checkins, current_campaign and images. Unfortunately, shoving all of the information into the response (whether or not the client has indicated any interest in it) means waiting for huge file downloads full of irrelevant data.
 
