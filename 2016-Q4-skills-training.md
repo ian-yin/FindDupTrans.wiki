@@ -477,7 +477,7 @@ There are a few methods you can utilize for debugging:
 ### Command-line debugging
 
 ```
-$ curl -X POST http://localhost/users/fg345d/followers --data @payload.json
+$ curl -X POST http://localhost/users/philsturgeon/comments --data @payload.json
 ```
 
 > It is not the most complicated way to initiate a request, but it is not the easiest. You will need to update that payload.json every time, or have a bunch of JSON in the CLI
