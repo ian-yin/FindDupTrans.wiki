@@ -489,7 +489,7 @@ A well built RESTful API will requires the use of HTTP headers. A "HTTP client" 
   - format HTTP request through a convenient GUI, choosing the HTTP verb, adding headers, entering a body, etc.,
   - present the HTTP response to you with formatting or in source view if you prefer.
 
-Commonly used REST clients are [postman](https://www.getpostman.com/docs/), [Insomnia](https://insomnia.rest/).
+Commonly used REST clients are [Postman](https://www.getpostman.com/docs/), [Insomnia](https://insomnia.rest/).
 
 ### Network debugging
 
